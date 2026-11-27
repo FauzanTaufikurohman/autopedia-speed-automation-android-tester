@@ -64,5 +64,4 @@ class ProfilePage:
                 self.SESSION_ENDED_LOGIN_BUTTON, "Masuk"
             )
         )
-        self.driver.find_element(*self.SESSION_ENDED_LOGIN_BUTTON).click()
 
